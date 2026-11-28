@@ -80,10 +80,8 @@ The repository contains the Jupyter Notebook implementation and related project 
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/VARADAkn/asi_dust_project.git
-   ```
+](https://github.com/VARADAkn/Handwritten-Digit-Recognition.git)   ```
 
-   Replace the URL above with this project's repository URL if it is different.
 
 2. Open the project notebook in Google Colab or Jupyter Notebook.
 3. Upload or configure the required dataset files.
