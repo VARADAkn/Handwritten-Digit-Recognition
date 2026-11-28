@@ -79,7 +79,7 @@ The repository contains the Jupyter Notebook implementation and related project 
 
 1. Clone this repository:
 
-   ```bash[(https://github.com/VARADAkn/Handwritten-Digit-Recognition.git)]   ```
+   ``[(https://github.com/VARADAkn/Handwritten-Digit-Recognition.git)]   ```
 
 
 2. Open the project notebook in Google Colab or Jupyter Notebook.
