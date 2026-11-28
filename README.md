@@ -77,11 +77,7 @@ The repository contains the Jupyter Notebook implementation and related project 
 
 ## How to Run
 
-1. Clone this repository:
-
-   ``[(https://github.com/VARADAkn/Handwritten-Digit-Recognition.git)]   ```
-
-
+1. Clone this repository
 2. Open the project notebook in Google Colab or Jupyter Notebook.
 3. Upload or configure the required dataset files.
 4. Run the notebook cells sequentially to reproduce the experiments and results.
